@@ -1,0 +1,12 @@
+DHT sensor library                  // Bibliothèque pour le capteur de température et d’humidité DHT
+LiquidCrystal I2C        // Bibliothèque pour contrôler un écran LCD I2C
+
+DHT11 → température / humidité air
+
+capteur humidité sol → analogique (pas de library)
+
+LDR luminosité → analogique (pas de library)
+
+relais pompe / ventilateur → pas de library
+
+LED → pas de library
